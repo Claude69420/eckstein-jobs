@@ -773,30 +773,6 @@
    "droppedWhy": "removed in app"
   },
   {
-   "jobNumber": 689,
-   "id": "Z2lkOi8vSm9iYmVyL0pvYi8xNTc3OTA3NzQ=",
-   "client": "Gary Harris Builders",
-   "clientKey": "Residential",
-   "street": "115 Lamont Boulevard",
-   "streetRaw": "115 Lamont Boulevard",
-   "city": "Winnipeg",
-   "title": "Complete Patio Repair",
-   "permit": "",
-   "status": "late",
-   "unscheduled": false,
-   "pending": false,
-   "hints": {
-    "asphalt": false,
-    "pavers": true
-   },
-   "lat": 49.871879,
-   "lon": -97.217771,
-   "ok": true,
-   "residential": true,
-   "droppedAt": "2026-10-07",
-   "droppedWhy": "residential, closed in Jobber"
-  },
-  {
    "jobNumber": 688,
    "id": "Z2lkOi8vSm9iYmVyL0pvYi8xNTc0NTE2ODk=",
    "client": "Harris Holdings Ltd.",
@@ -891,30 +867,6 @@
    "ok": true,
    "closed": true,
    "droppedAt": "2026-10-17",
-   "droppedWhy": "removed in app"
-  },
-  {
-   "jobNumber": 683,
-   "id": "Z2lkOi8vSm9iYmVyL0pvYi8xNTcwNDUwNTA=",
-   "client": "ACV Sewer & Water",
-   "clientKey": "ACV",
-   "street": "235 Isabel Street",
-   "streetRaw": "235 Isabel Street",
-   "city": "Winnipeg",
-   "title": "235 Isabel St. - Restorations",
-   "permit": "",
-   "status": "archived",
-   "unscheduled": false,
-   "pending": false,
-   "hints": {
-    "asphalt": false,
-    "pavers": false
-   },
-   "lat": 49.9048468,
-   "lon": -97.1472692,
-   "ok": true,
-   "closed": true,
-   "droppedAt": "2026-10-08",
    "droppedWhy": "removed in app"
   },
   {
@@ -1038,30 +990,6 @@
    "droppedWhy": "removed in app"
   },
   {
-   "jobNumber": 664,
-   "client": "Crown Pipeline Ltd.",
-   "clientKey": "Crown",
-   "street": "130 Midland St",
-   "streetRaw": "130 Midland St",
-   "city": "Winnipeg",
-   "title": "130 Midland St - 357582",
-   "permit": "357582",
-   "status": "action_required",
-   "unscheduled": false,
-   "pending": false,
-   "lat": 49.910029,
-   "lon": -97.190319,
-   "ok": true,
-   "closed": true,
-   "hints": {
-    "asphalt": false,
-    "pavers": false
-   },
-   "id": null,
-   "droppedAt": "2026-10-08",
-   "droppedWhy": "removed in app"
-  },
-  {
    "jobNumber": 661,
    "id": "Z2lkOi8vSm9iYmVyL0pvYi8xNTQ3OTI3MzQ=",
    "client": "Crown Pipeline Ltd.",
@@ -1155,54 +1083,6 @@
    "ok": true,
    "closed": true,
    "droppedAt": "2026-10-14",
-   "droppedWhy": "removed in app"
-  },
-  {
-   "jobNumber": 651,
-   "id": "Z2lkOi8vSm9iYmVyL0pvYi8xNTQyODc0Mzk=",
-   "client": "Crown Pipeline Ltd.",
-   "clientKey": "Crown",
-   "street": "133 Niakwa Rd",
-   "streetRaw": "133 Niakwa Rd",
-   "city": "Winnipeg",
-   "title": "133 Niakwa Rd - 355294",
-   "permit": "355294",
-   "status": "archived",
-   "unscheduled": false,
-   "pending": false,
-   "hints": {
-    "asphalt": false,
-    "pavers": false
-   },
-   "lat": 49.8560713,
-   "lon": -97.0983628,
-   "ok": true,
-   "closed": true,
-   "droppedAt": "2026-10-07",
-   "droppedWhy": "removed in app"
-  },
-  {
-   "jobNumber": 648,
-   "id": "Z2lkOi8vSm9iYmVyL0pvYi8xNTQwMTgwOTk=",
-   "client": "Harris Holdings Ltd.",
-   "clientKey": "Harris",
-   "street": "277 Provencher Blvd",
-   "streetRaw": "265 & 277 Provencher Blvd",
-   "city": "Winnipeg",
-   "title": "265 and 277 Provencher Blvd - 357774",
-   "permit": "357774",
-   "status": "archived",
-   "unscheduled": false,
-   "pending": false,
-   "hints": {
-    "asphalt": false,
-    "pavers": false
-   },
-   "lat": 49.893657,
-   "lon": -97.117632,
-   "ok": true,
-   "closed": true,
-   "droppedAt": "2026-10-08",
    "droppedWhy": "removed in app"
   },
   {
@@ -1323,30 +1203,6 @@
    "ok": true,
    "closed": true,
    "droppedAt": "2026-10-09",
-   "droppedWhy": "removed in app"
-  },
-  {
-   "jobNumber": 444,
-   "id": "Z2lkOi8vSm9iYmVyL0pvYi8xNDEzMTkwNzI=",
-   "client": "Crown Pipeline Ltd.",
-   "clientKey": "Crown",
-   "street": "1924 St Mary's Rd",
-   "streetRaw": "1924 St Mary's Rd",
-   "city": "Winnipeg",
-   "title": "1924 St Mary's Rd - 351218",
-   "permit": "351218",
-   "status": "archived",
-   "unscheduled": false,
-   "pending": false,
-   "hints": {
-    "asphalt": false,
-    "pavers": false
-   },
-   "lat": 49.814203,
-   "lon": -97.112556,
-   "ok": true,
-   "closed": true,
-   "droppedAt": "2026-10-07",
    "droppedWhy": "removed in app"
   }
  ]
