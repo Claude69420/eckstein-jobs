@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-22T18:52:16+00:00",
+ "updated_utc": "2026-12-22T21:51:25+00:00",
  "total": 11,
  "mapped": 11,
  "failed": [],
@@ -11,10 +11,10 @@
  },
  "cache_entries": 397,
  "geocode_api_calls": 0,
- "closed": 59,
+ "closed": 36,
  "stages_read": "ok",
  "stages_beta_read": "not read (single-file mode)",
  "stage_entries": {
-  "stages.json": 87
+  "stages.json": 106
  }
 }
